@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "StackSort: nothing to undo."
+msgstr "StackSort: ничего не менять."
+
+msgid "Cannot arrange inventory: the items do not fit."
+msgstr "Не удается организовать инвентаризацию: предметы не подходят."
+
+msgid "no layout fits, the game's arrange"
+msgstr "Никакой макет не подходит, аранжировка игры"
+
+msgid "StackSort on Arrange"
+msgstr "Сортировка стопок при упорядочивании"
+
+msgid "Width goal"
+msgstr "Целевая ширина"
+
+msgid "default_dim: start with the Width goal (columns packed to the left) instead of Height (rows packed to the top)."
+msgstr "default_dim: начните с гола Width (колонки, упакованные влево) вместо Height (ряды, упакованные в верхней части)."
+
+msgid "Merge stacks"
+msgstr "Объединять стопки"
+
+msgid "consolidate_stacks: merge stackable items into full stacks before the first sort."
+msgstr "consolidate_stacks: слияние укладываемых элементов в полные стека перед первым сортом."
+
+msgid "Layouts in the cycle"
+msgstr "Схемы сортировки в цикле"
+
+msgid "top_targets: how many layouts a click cycles through."
+msgstr "top_targets: сколько макетов проходит цикл кликов."
+
+msgid "Log level"
+msgstr "Уровень журнала"
+
+msgid "log_level: 0 errors only, 1 normal, 2 also every candidate layout (written to the mod log)."
+msgstr "log_level: только 0 ошибок, 1 нормальный, 2 также каждый макет кандидата (записанный в журнал мод)."

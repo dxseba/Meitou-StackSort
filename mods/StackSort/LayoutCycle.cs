@@ -81,7 +81,7 @@ static class LayoutCycle
     {
         if (cycle is null)
         {
-            world.Post("StackSort: nothing to undo.");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "StackSort: нечего отменять." : "StackSort: nothing to undo."));
             return;
         }
 
@@ -89,7 +89,7 @@ static class LayoutCycle
         Cycles.Remove(key);
         Shown.TryRemove(key, out _);
         StackSortMod.Log(1, () => $"Restored the layout before the sort for {Grid(key.Item2)}");
-        world.Post("StackSort: sort undone.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "StackSort: сортировка отменена." : "StackSort: sort undone."));
     }
 
     /// <summary>
@@ -141,7 +141,7 @@ static class LayoutCycle
             Packer.Restore(undo);
             Cycles.Remove(key);
             Shown.TryRemove(key, out _);
-            if (!InventoryCommands.Arrange(inventory, bag)) world.Post("Cannot arrange inventory: the items do not fit.");
+            if (!InventoryCommands.Arrange(inventory, bag)) world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Не удалось упорядочить инвентарь: предметы не помещаются." : "Cannot arrange inventory: the items do not fit."));
             return null;
         }
 

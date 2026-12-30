@@ -49,6 +49,7 @@ public sealed class StackSortMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         Original = OriginalFiles.Load(context.Folder);
         Settings.WidthGoal = Original.WidthGoal;
         Settings.Consolidate = Original.Consolidate;
